@@ -1,0 +1,92 @@
+{
+    "threads_processos": [
+        {
+            "id": 1,
+            "questao": "Programa em execução com recursos próprios."
+        },
+        {
+            "id": 2,
+            "questao": "Unidade de execução dentro de um processo."
+        },
+        {
+            "id": 3,
+            "questao": "Processos não compartilham memória 
+                        threads compartilham memória
+                          processos são mais pesados"
+        },
+        {
+            "id": 4,
+            "questao": "Mudança da CPU entre processos ou threads."
+        },
+        {
+            "id": 5,
+            "questao": "Acesso simultâneo a dados compartilhados causando erros."
+        },
+        {
+            "id": 6,
+            "questao": "Threads ficam presas esperando recursos umas das outras."
+        },
+        {
+            "id": 7,
+            "questao": "Mais desempenho
+                    mais responsividade"
+        },
+        {
+            "id": 8,
+            "questao": "Mais bugs
+                 difícil depuração"
+        },
+        {
+            "id": 9,
+            "questao": "Concorrência: tarefas intercaladas
+                       paralelismo: tarefas ao mesmo tempo"
+        },
+        {
+            "id": 10,
+            "questao": "Comunicação entre processos. pipes, memória compartilhada."
+        }
+    ],
+    "gerenciamento_memoria": [
+        {
+            "id": 11,
+            "questao": "Uso do disco como extensão da RAM."
+        },
+        {
+            "id": 12,
+            "questao": "Memória dividida em páginas de tamanho fixo."
+        },
+        {
+            "id": 13,
+            "questao": "Página não está na RAM."
+        },
+        {
+            "id": 14,
+            "questao": "Lógica: vista pelo programa física RAM"
+        },
+        {
+            "id": 15,
+            "questao": "Memória dividida em partes variáveis."
+        },
+        {
+            "id": 16,
+            "questao": "Remove a página menos usada recentemente."
+        },
+        {
+            "id": 17,
+            "questao": "Interna: desperdício dentro do bloco
+e                       externa: espaços livres espalhados"
+        },
+        {
+            "id": 18,
+            "questao": "Indica se a página está na RAM."
+        },
+        {
+            "id": 19,
+            "questao": "Cache de endereços de memória."
+        },
+        {
+            "id": 20,
+            "questao": "Troca de páginas entre RAM e disco."
+        }
+    ]
+}
